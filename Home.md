@@ -2,6 +2,7 @@
 https://learn-hasura-gaku.herokuapp.com/  
 でコンソールにアクセスできる  
 ※herokuなんで、dynoが寝てる場合、初回数秒かかる  
+※まぁ、本番環境だと危険な気がするので、コンソールは表示しない設定で運用かも  
 ※ぶっ壊してもらってOK  
 
 # 現状のheroku上のテーブル構成
@@ -28,5 +29,8 @@ create table tasks
 ```
 
 # 遊び方
+![](https://github.com/gaku3601/learn-hasura/blob/master/document/cap1.png?raw=true)
+・GraphQLタブでGraphQLクエリ等々を打って、確認できる
 
-
+![](https://github.com/gaku3601/learn-hasura/blob/master/document/cap2.png?raw=true)
+・DATAタブでテーブルの新規作成やデータの格納を行える
